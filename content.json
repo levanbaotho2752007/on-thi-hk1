@@ -1,0 +1,60 @@
+{
+  "updated": "2026-12-08",
+  "subjects": [
+    {
+      "id": "triet",
+      "short": "Triết",
+      "name": "Triết học Mác-Lênin",
+      "code": "BAS1150",
+      "exam": "2026-12-18T13:00",
+      "room": "2B34",
+      "format": "Ôn theo bộ đề 46 trang lớp phát",
+      "color": "#c8102e",
+      "units": []
+    },
+    {
+      "id": "ctdl",
+      "short": "CTDL&GT",
+      "name": "Cấu trúc dữ liệu và giải thuật",
+      "code": "INT13185",
+      "exam": "2026-12-24T13:00",
+      "room": "2B21",
+      "format": "Code C++ 75 phút, file ôn 48 bài",
+      "color": "#2156d9",
+      "units": []
+    },
+    {
+      "id": "phapluat",
+      "short": "Pháp luật",
+      "name": "Pháp luật và Sở hữu trí tuệ",
+      "code": "BSA12117",
+      "exam": "2026-12-28T07:30",
+      "room": "2A27",
+      "format": "Trắc nghiệm, ngân hàng 239 câu chia 10 phần",
+      "color": "#a8780a",
+      "units": []
+    },
+    {
+      "id": "mach",
+      "short": "Lý thuyết mạch",
+      "name": "Lý thuyết mạch",
+      "code": "ELE1318",
+      "exam": "2026-12-28T13:00",
+      "room": "2A27",
+      "format": "Tự luận 4 câu (1 + 2 + 3 + 4 điểm)",
+      "color": "#0e8f7e",
+      "units": []
+    },
+    {
+      "id": "toan",
+      "short": "Toán KT",
+      "name": "Toán kỹ thuật",
+      "code": "BAS1221",
+      "exam": "2026-12-30T09:30",
+      "room": "2E37",
+      "format": "Trắc nghiệm 40 câu / 80 phút, không tài liệu",
+      "color": "#7a3fd1",
+      "units": []
+    }
+  ]
+}
